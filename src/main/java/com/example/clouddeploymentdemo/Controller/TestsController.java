@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class TestsController {
 
-    @GetMapping("/hello")
+    @GetMapping("/hellos")
     public String hello() {
         return "Hello from Cloud Deployment!";
     }
